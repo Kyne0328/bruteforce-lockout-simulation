@@ -1,0 +1,8 @@
+metric,value
+bcrypt_cost_factor,12
+total_runs,30
+warmup_runs_discarded,3
+recorded_runs,27
+mu_seconds,0.179436
+sigma_seconds,0.001578
+source,Terminal output from local benchmark.py run
