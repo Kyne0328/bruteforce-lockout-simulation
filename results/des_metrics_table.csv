@@ -1,0 +1,5 @@
+Policy,Average waiting time (s),Average queue length,Maximum queue length,Throughput / hour,Server utilization,Average processing time (s)
+A. Baseline,0.0001,0.0,2,908.3,1.68%,0.1999
+B1. Lockout 3,0.0001,0.0,1,12.0,0.02%,0.1998
+B2. Lockout 5,0.0,0.0,1,20.0,0.04%,0.1999
+C. Improved,0.0001,0.0,1,175.8,0.33%,0.1997

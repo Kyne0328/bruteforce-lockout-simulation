@@ -1,0 +1,5 @@
+Policy,Legit success rate,Legit blocked rate,Attacker wrong tries,Account lockouts,Alerts
+A. Baseline,0.967 +/- 0.016,0.000 +/- 0.000,21751 +/- 20,0 +/- 0,0 +/- 0
+B1. Lockout 3,0.004 +/- 0.004,0.996 +/- 0.004,289 +/- 1,96 +/- 0,96 +/- 0
+B2. Lockout 5,0.008 +/- 0.007,0.992 +/- 0.007,481 +/- 1,96 +/- 0,96 +/- 0
+C. Improved,0.965 +/- 0.014,0.000 +/- 0.000,4168 +/- 15,0 +/- 0,439 +/- 3

@@ -1,0 +1,5 @@
+Policy,Legit success,Legit blocked,Attacker guesses/day,Lockouts/day,Alerts/day
+A. Baseline,97.5%,0.0%,21746,0,0
+B1. Lockout 3,0.5%,99.5%,288,96,96
+B2. Lockout 5,0.4%,99.6%,481,96,96
+C. Improved,96.8%,0.0%,4163,0,437

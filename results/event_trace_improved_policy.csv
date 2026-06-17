@@ -1,0 +1,121 @@
+Time,Seconds,Actor,Event,Queue Length,Server Busy,Result,Policy
+00:00:00,0.149,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:00,0.149,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:00,0.149,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:00,0.419,Attacker,Authentication completed,0,0,Wrong password; recent failures = 1,C. Improved
+00:00:00,0.578,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:00,0.578,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:00,0.578,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:00,0.763,Attacker,Authentication completed,0,0,Wrong password; recent failures = 2,C. Improved
+00:00:01,1.555,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:01,1.555,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:01,1.555,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:01,1.771,Attacker,Authentication completed,0,0,Wrong password; recent failures = 3,C. Improved
+00:00:02,2.84,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:02,2.84,Attacker,Progressive delay applied,0,0,Delayed 5.0 s before queue entry,C. Improved
+00:00:03,3.752,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:03,3.752,Attacker,Progressive delay applied,0,0,Delayed 5.0 s before queue entry,C. Improved
+00:00:05,5.441,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:05,5.441,Attacker,Progressive delay applied,0,0,Delayed 5.0 s before queue entry,C. Improved
+00:00:06,6.813,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:06,6.813,Attacker,Progressive delay applied,0,0,Delayed 5.0 s before queue entry,C. Improved
+00:00:06,6.981,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:06,6.981,Attacker,Progressive delay applied,0,0,Delayed 5.0 s before queue entry,C. Improved
+00:00:07,7.258,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:07,7.258,Attacker,Progressive delay applied,0,0,Delayed 5.0 s before queue entry,C. Improved
+00:00:07,7.621,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:07,7.621,Attacker,Progressive delay applied,0,0,Delayed 5.0 s before queue entry,C. Improved
+00:00:07,7.84,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:07,7.84,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:08,8.029,Attacker,Authentication completed,0,0,Wrong password; recent failures = 4,C. Improved
+00:00:08,8.752,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:08,8.752,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:08,8.978,Attacker,Authentication completed,0,0,Wrong password; recent failures = 5; admin alert generated,C. Improved
+00:00:10,10.441,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:10,10.441,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:10,10.637,Attacker,Authentication completed,0,0,Wrong password; recent failures = 6,C. Improved
+00:00:10,10.714,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:10,10.714,Attacker,Progressive delay applied,0,0,Delayed 5.0 s before queue entry,C. Improved
+00:00:11,11.596,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:11,11.596,Attacker,Progressive delay applied,0,0,Delayed 5.0 s before queue entry,C. Improved
+00:00:11,11.813,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:11,11.813,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:11,11.981,Attacker,Request entered authentication queue,1,1,Waiting for server capacity,C. Improved
+00:00:11,11.981,Attacker,Authentication service started,0,2,Waited 0.000 s,C. Improved
+00:00:11,11.983,Attacker,Authentication completed,0,1,Wrong password; recent failures = 7,C. Improved
+00:00:12,12.208,Attacker,Authentication completed,0,0,Wrong password; recent failures = 8,C. Improved
+00:00:12,12.258,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:12,12.258,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:12,12.389,Attacker,Authentication completed,0,0,Wrong password; recent failures = 9,C. Improved
+00:00:12,12.621,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:12,12.621,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:12,12.854,Attacker,Authentication completed,0,0,Wrong password; source block triggered,C. Improved
+00:00:12,12.881,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:12,12.881,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:13,13.69,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:13,13.69,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:15,15.59,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:15,15.59,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:15,15.714,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:15,15.714,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:15,15.907,Attacker,Authentication completed,0,0,Wrong password; recent failures = 1,C. Improved
+00:00:15,15.99,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:15,15.99,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:16,16.596,Attacker,Request entered authentication queue,1,0,Waiting for server capacity,C. Improved
+00:00:16,16.596,Attacker,Authentication service started,0,1,Waited 0.000 s,C. Improved
+00:00:16,16.887,Attacker,Authentication completed,0,0,Wrong password; recent failures = 2,C. Improved
+00:00:18,18.599,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:18,18.599,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:19,19.591,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:19,19.591,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:20,20.524,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:20,20.524,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:21,21.109,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:21,21.109,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:22,22.249,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:22,22.249,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:22,22.606,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:22,22.606,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:24,24.479,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:24,24.479,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:27,27.147,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:27,27.147,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:27,27.308,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:27,27.308,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:29,29.672,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:29,29.672,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:29,29.877,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:29,29.877,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:29,29.992,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:29,29.992,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:30,30.127,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:30,30.127,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:30,30.448,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:30,30.448,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:33,33.198,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:33,33.198,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:34,34.081,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:34,34.081,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:35,35.585,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:35,35.585,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:37,37.209,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:37,37.209,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:37,37.776,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:37,37.776,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:38,38.184,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:38,38.184,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:39,39.58,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:39,39.58,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:40,40.365,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:40,40.365,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:41,41.693,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:41,41.693,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:43,43.997,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:43,43.997,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:45,45.548,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:45,45.548,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:46,46.03,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:46,46.03,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:49,49.11,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved
+00:00:49,49.11,Attacker,Attempt rejected before authentication,0,0,Source currently blocked,C. Improved
+00:00:49,49.342,Attacker,Login attempt arrived,0,0,Password submitted,C. Improved

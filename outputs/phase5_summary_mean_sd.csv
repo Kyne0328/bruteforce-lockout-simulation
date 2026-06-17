@@ -1,4 +1,0 @@
-scenario,mean_queue_wait_ms_mean,mean_queue_wait_ms_std,attacker_attempts_processed_mean,attacker_attempts_processed_std,legit_attempts_processed_mean,legit_attempts_processed_std,attacker_attempts_blocked_mean,attacker_attempts_blocked_std,legit_attempts_blocked_mean,legit_attempts_blocked_std,alert_count_mean,alert_count_std,lockout_event_count_mean,lockout_event_count_std,first_lockout_time_s_mean,first_lockout_time_s_std
-A,1.0917244594225637,0.037769938168311284,86399.0,0.0,2914.4,56.12327700894004,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,
-B,18.820689638877347,3.0866658544369363,307.6,4.6236109025065755,9.5,2.798809270624444,86062.4,306.37166970854105,2904.9,56.64205347815549,96.0,0.0,96.0,0.0,3.3314452225613813,1.5941677998252313
-C,19.082980061543353,2.13577845283292,502.9,5.3634565968847605,16.5,5.441609239104836,85867.1,302.8958200071109,2897.9,55.824029075499716,96.0,0.0,96.0,0.0,4.7714010016347315,1.8045772046328863
